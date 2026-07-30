@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit cache
+.streamlit/
+
+# ChromaDB vector database (can be recreated)
+vectorstore/
+
+# OS files
+.DS_Store
+Thumbs.db
